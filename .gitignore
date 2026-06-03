@@ -1,0 +1,53 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+pip-wheel-metadata/
+*.sqlite3
+*.db
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Runtime
+debug.log
+*.log
+*.tmp
+*.swp
+.python-version
+
+# Generated artifacts
+output/
+.cache/
+tmp_pdf_images/
+
+# Assignment files / local test data
+patient*.pdf
+Discharge_Summary_Agent_TakeHome_Task_Dscribe.pdf
+
+# Reports generated during development
+audit_report.md
+architecture_review.md
+
+# OS
+.DS_Store
+Thumbs.db
